@@ -1,0 +1,7 @@
+How to install Test Object (dummy)
+
+Windows: double-click "Test Object Setup (Windows).exe".
+Mac: double-click "Test Object (Mac).command".
+Chromebook: run "Test Object (Chromebook).sh" in the Linux terminal.
+
+Every file here is a dummy used to test Dataverse Bridge.
