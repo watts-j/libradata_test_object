@@ -5,3 +5,5 @@ Mac: double-click "Test Object (Mac).command".
 Chromebook: run "Test Object (Chromebook).sh" in the Linux terminal.
 
 Every file here is a dummy used to test Dataverse Bridge.
+
+Dummy contents version 0.2.

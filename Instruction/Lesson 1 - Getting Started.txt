@@ -1,3 +1,5 @@
 Lesson 1: Getting started (dummy)
 
 This lesson is a dummy used to test Dataverse Bridge.
+
+Dummy contents version 0.2.

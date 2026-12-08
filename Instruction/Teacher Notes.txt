@@ -1,3 +1,5 @@
 Teacher notes (dummy)
 
 These notes are a dummy used to test Dataverse Bridge.
+
+Dummy contents version 0.2.
