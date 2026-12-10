@@ -10,7 +10,7 @@ permissions:
 jobs:
   bridge:
     if: ${{ !github.event.release.prerelease }}
-    uses: watts-j/dataverse_bridge/.github/workflows/dataverse-bridge.yml@main
+    uses: maketolearn/dataverse_bridge/.github/workflows/dataverse-bridge.yml@main
     # Testing: send to Dataverse's demo server instead of LibraData.
     with:
       server: https://demo.dataverse.org
